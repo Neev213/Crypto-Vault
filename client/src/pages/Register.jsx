@@ -64,7 +64,7 @@ export default function Register() {
             <Input label="Password" type="password" value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} required minLength={6} />
             <label className="block">
               <span className="mb-1.5 block text-sm text-zinc-400">Avatar (optional)</span>
-              <input type="file" accept="image/*" onChange={(e) => setAvatar(e.target.files?.[0])} className="w-full text-sm text-zinc-500 file:mr-4 file:rounded-lg file:border-0 file:bg-cyan-500/20 file:px-4 file:py-2 file:text-cyan-400" />
+              <input type="file" accept="image/*" onChange={(e) => setAvatar(e.target.files?.[0])} className="w-full text-sm text-zinc-500 file:mr-4 cursor-pointer file:rounded-lg file:border-0 file:bg-cyan-500/20 file:px-4 file:py-2 file:text-cyan-400" />
             </label>
           </div>
 
